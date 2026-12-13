@@ -1,0 +1,17 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.footlights.riglevel">
+    <uses-feature android:name="android.hardware.sensor.accelerometer" android:required="false" />
+    <application
+        android:label="Footlights Rig Level"
+        android:icon="@drawable/ic_footlights"
+        android:theme="@style/FootlightsTheme"
+        android:allowBackup="false">
+        <activity android:name=".RigActivity" android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

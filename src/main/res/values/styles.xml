@@ -1,0 +1,9 @@
+<resources>
+    <style name="FootlightsTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#111C24</item>
+        <item name="android:statusBarColor">#0C151C</item>
+        <item name="android:navigationBarColor">#0C151C</item>
+        <item name="android:colorAccent">#76E0CB</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>

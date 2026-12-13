@@ -1,0 +1,13 @@
+<resources>
+    <item name="mark_pitch" type="id" />
+    <item name="mark_roll" type="id" />
+    <item name="mark_tolerance" type="id" />
+    <item name="mark_fixture" type="id" />
+    <item name="mark_production" type="id" />
+    <item name="mark_zone" type="id" />
+    <item name="mark_note" type="id" />
+    <item name="mark_query" type="id" />
+    <item name="tool_span" type="id" />
+    <item name="tool_angle" type="id" />
+    <item name="tool_rise" type="id" />
+</resources>
